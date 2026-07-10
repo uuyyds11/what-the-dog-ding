@@ -1,0 +1,18 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Source/private materials are intentionally not part of this public pet package.
+artifacts/
+docs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.psd
+*.xcf
+*.prompt
